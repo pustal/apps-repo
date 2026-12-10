@@ -14,7 +14,7 @@ pool: main
 nsfw: true
 # The app targets the browser engine of webOS 4 (Chromium 53) and newer.
 requirements:
-  webosRelease: '>=4.0'
+  webosRelease: '>=5.0'
 # Shown above the description (images from the app's README)
 screenshots:
   - url: https://raw.githubusercontent.com/pustal/StashWebOS/main/docs/screenshots/home.png
